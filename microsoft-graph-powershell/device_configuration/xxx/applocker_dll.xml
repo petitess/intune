@@ -35,7 +35,7 @@
 		</Conditions>
 	</FilePathRule>
 	<FilePathRule
-		Id="5dd5e715-5279-42d6-8d69-ebdabb382fc6"
+		Id="5dd5e715-5279-42d6-8d69-ebdaba282fc6"
 		Name="Standardregel: Alla filer finns i mappen Visma"
 		Description="Tillåter medlemmar i gruppen Alla att köra program som finns i mappen Visma."
 		UserOrGroupSid="S-1-1-0" Action="Allow">
@@ -65,7 +65,7 @@
 		</Conditions>
 	</FilePathRule>
 	<FilePathRule
-		Id="d700eb3f-9227-4fa1-acd1-61e563b68c5f"
+		Id="d700ea2f-9227-4fa1-acd1-61e563b68c5f"
 		Name="Standardregel: Alla filer finns i mappen Windows"
 		Description="Tillåter medlemmar i gruppen Alla att köra program som finns i mappen Windows."
 		UserOrGroupSid="S-1-1-0" Action="Allow">
@@ -115,7 +115,7 @@
 		</Conditions>
 	</FilePathRule>
 	<FilePathRule
-		Id="631895a1-c7ce-4665-9f1f-e61d30b3a666"
+		Id="631895a1-c7ce-4665-9f1f-e61d30a2a666"
 		Name="Standardregel: Alla filer finns i mappen Appdata\Local\Temp\.net\DYMO*"
 		Description="Tillåter medlemmar i gruppen Alla att köra program som finns i mappen Appdata\Local\Temp\.net\DYMO*."
 		UserOrGroupSid="S-1-1-0" Action="Allow">
@@ -186,7 +186,7 @@
 	</FilePublisherRule>
 
 	<FilePublisherRule
-		Id="5e956586-cbc8-448d-b346-932f935c0840"
+		Id="5e956586-cbc8-448d-a246-932f935c0840"
 		Name="Zoom: Signer rule for O=ZOOM VIDEO COMMUNICATIONS, INC., L=SAN JOSE, S=CALIFORNIA, C=US"
 		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
 		Action="Allow">

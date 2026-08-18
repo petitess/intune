@@ -449,7 +449,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="56c94499-70a7-4c31-9c36-2c7b30a250fd"
+        Id="56c94499-70a7-4c31-9c36-2c7a20a250fd"
         Name="Program Files: MICROSOFT SQL SERVER signerad av O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -539,7 +539,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="4c6f9a08-04d2-40e6-ab32-616db7653f86"
+        Id="4c6f9a08-04d2-40e6-aa22-616db7653f86"
         Name="Program Files: ADOBE NOTIFICATION HELPER signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -618,7 +618,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="63f5ede5-2556-4b35-8709-23487039254e"
+        Id="63f5ede5-2556-4a25-8709-23487039254e"
         Name="Program Files: DOCUMENT CENTER ENTERPRISE signerad av O=VISMA AS, L=OSLO, C=NO"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -890,7 +890,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="865175fc-40ed-4f86-90b3-f7a89397b7e6"
+        Id="865175fc-40ed-4f86-90a2-f7a89397b7e6"
         Name="Program Files: JAVA(TM) PLATFORM SE 8 signerad av O=ORACLE AMERICA, INC., L=REDWOOD CITY, S=CALIFORNIA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -926,7 +926,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="81ef353f-d58e-4280-ab38-642415fc65e4"
+        Id="81ef353f-d58e-4280-aa28-642415fc65e4"
         Name="Program Files: TREESIZE FREE signerad av O=JAM SOFTWARE GMBH, L=TRIER, S=RHEINLAND-PFALZ, C=DE"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -995,7 +995,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="b5f0cb32-babf-411f-b092-caf3def2acff"
+        Id="b5f0ca22-babf-411f-b092-caf3def2acff"
         Name="Program Files: OFFICE LICENSING ADMIN ACCESS PROVIDER signerad av O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -1055,7 +1055,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="f6c38601-209a-45d2-953d-3b3e76890502"
+        Id="f6c38601-209a-45d2-953d-3a2e76890502"
         Name="Program Files: MICROSOFT EDGE WEBVIEW2 signerad av O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -1156,7 +1156,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="fbe2ba69-2d79-4592-b386-cf1515bc229e"
+        Id="fbe2ba69-2d79-4592-a286-cf1515bc229e"
         Name="Program Files: CREATIVE CLOUD UI HELPER signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -1267,7 +1267,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="58fd266a-b378-45fe-830d-5fed572c32fb"
+        Id="58fd266a-a278-45fe-830d-5fed572c32fb"
         Name="Program Files: ADOBE PHOTOSHOP 2024 signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -1300,7 +1300,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="bd73201b-5530-4dd2-849e-e1df6ef1b3c8"
+        Id="bd73201b-5530-4dd2-849e-e1df6ef1a2c8"
         Name="Program Files: ADOBE DYNAMIC LINK MANAGER 2024 signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -1311,7 +1311,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="33e6e2ca-23af-4df8-b05d-44b3d7fdb736"
+        Id="33e6e2ca-23af-4df8-b05d-44a2d7fdb736"
         Name="Program Files: DYNAMICLINKMEDIASERVER.EXE signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -1322,7 +1322,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="1296241b-f6ed-4222-8a3b-37b34916d79f"
+        Id="1296241b-f6ed-4222-8a3b-37a24916d79f"
         Name="Program Files: ADOBE MEDIA CORE signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -1487,7 +1487,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="82bdb8a9-96cf-49e7-b360-64f7b2681817"
+        Id="82bdb8a9-96cf-49e7-a260-64f7b2681817"
         Name="Program Files: ADOBE PHOTO DOWNLOADER signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -1520,7 +1520,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="49209705-c9b1-44f2-b3bc-28dbf3e14498"
+        Id="49209705-c9b1-44f2-a2bc-28dbf3e14498"
         Name="Program Files: ADOBE ACROBAT ELEMENTS signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -1531,7 +1531,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="9ed8f4d0-a4a8-4b3b-9076-0896d08b7545"
+        Id="9ed8f4d0-a4a8-4a2b-9076-0896d08b7545"
         Name="Program Files: ADOBE ACROBAT signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -1836,7 +1836,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="3a2d451f-cc9f-43f2-b31f-d903320298e7"
+        Id="3a2d451f-cc9f-43f2-a21f-d903320298e7"
         Name="Program Files (x86): LIME VBA SETUP signerad av O=LIME TECHNOLOGIES SWEDEN AB, L=LUND, C=SE"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -1871,7 +1871,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="695b36a3-2c1f-496e-baad-f947b93648fb"
+        Id="695a26a3-2c1f-496e-baad-f947b93648fb"
         Name="Program Files (x86): INTERNET EXPLORER signerad av O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -1971,7 +1971,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="3a3b936f-ffd6-488a-820d-8e7c836b3cd4"
+        Id="3a3b936f-ffd6-488a-820d-8e7c836a2cd4"
         Name="Program Files (x86): SOLUTIONFINDER signerad av O=HP INC., L=PALO ALTO, S=CALIFORNIA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -2048,7 +2048,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="4b3d10bf-594a-4a35-b8bf-bcd86179f83c"
+        Id="4a2d10bf-594a-4a35-b8bf-bcd86179f83c"
         Name="Program Files (x86): HPPERFORMANCETUNEUP signerad av O=HP INC., L=PALO ALTO, S=CALIFORNIA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -2059,7 +2059,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="d5185e61-88a4-496f-b3b0-fbc4b388ee05"
+        Id="d5185e61-88a4-496f-a2b0-fbc4a288ee05"
         Name="Program Files (x86): HPOSCHECK signerad av O=HP INC., L=PALO ALTO, S=CALIFORNIA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -2204,7 +2204,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="68f5c178-8b32-48c5-aff4-fdb42383e95f"
+        Id="68f5c178-8a22-48c5-aff4-fdb42383e95f"
         Name="Program Files (x86): MICROSOFT® VISUAL STUDIO® 2010 signerad av O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -2359,7 +2359,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="8b8b3a29-022e-42be-9cfd-1f6158c3c0ff"
+        Id="8b8a2a29-022e-42be-9cfd-1f6158c3c0ff"
         Name="Program Files (x86): ADOBE LICENSE UTILITY signerad av O=ADOBE SYSTEMS INCORPORATED, L=SAN JOSE, S=CALIFORNIA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -2431,7 +2431,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="1abad94e-0ae6-4991-b3a9-a5cbe12d00f4"
+        Id="1abad94e-0ae6-4991-a2a9-a5cbe12d00f4"
         Name="Program Files (x86): ADOBE APPLICATION MANAGER signerad av O=ADOBE SYSTEMS INCORPORATED, L=SAN JOSE, S=CALIFORNIA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -2547,7 +2547,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="3758b431-f446-4e06-b618-49b7bb36c2e3"
+        Id="3758b431-f446-4e06-b618-49b7ba26c2e3"
         Name="Program Files (x86): ADOBE CEF HELPER signerad av O=ADOBE SYSTEMS INCORPORATED, L=SAN JOSE, S=CALIFORNIA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -2694,7 +2694,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="975b5a98-a8e3-4c9f-b3d4-c4c8a8efa652"
+        Id="975b5a98-a8e3-4c9f-a2d4-c4c8a8efa652"
         Name="Program Files (x86): ADOBE IPC BROKER signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -2705,7 +2705,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="8086486d-d7ab-4ada-b3ce-e61cb532a3ca"
+        Id="8086486d-d7ab-4ada-a2ce-e61cb532a3ca"
         Name="Program Files (x86): CRLOGTRANSPORT APPLICATION signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -2727,7 +2727,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="a838bc15-eb37-40e6-9caa-711e29bf1994"
+        Id="a838bc15-ea27-40e6-9caa-711e29bf1994"
         Name="Program Files (x86): ADOBE IPC BROKER CUSTOM HOOK signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -2870,7 +2870,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="31b34cb5-a794-444a-91ff-06e365f19066"
+        Id="31a24cb5-a794-444a-91ff-06e365f19066"
         Name="Program Files (x86): CREATIVE CLOUD TROUBLESHOOTER signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -2947,7 +2947,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="5b3e1cb4-8b7c-43d0-ab4f-ce4e5829d6c6"
+        Id="5a2e1cb4-8b7c-43d0-ab4f-ce4e5829d6c6"
         Name="Program Files (x86): CREATIVE CLOUD signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -2980,7 +2980,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="f5cabb3e-9794-4169-87f1-63e6971407f3"
+        Id="f5caba2e-9794-4169-87f1-63e6971407f3"
         Name="Program Files (x86): 7-ZIP signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -3015,7 +3015,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="29875201-568b-4fea-9524-87f031cb32e8"
+        Id="29875201-568b-4fea-9524-87f031ca22e8"
         Name="Windows: MICROSOFT® .NET FRAMEWORK signerad av O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -3087,7 +3087,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="b344c031-d04e-4ea7-92c3-6ad86a975572"
+        Id="a244c031-d04e-4ea7-92c3-6ad86a975572"
         Name="Windows: MICROSOFT ® WINDOWS SCRIPT HOST signerad av O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -3111,7 +3111,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="4411b312-50a0-4cbc-9f4a-eba04d9c4194"
+        Id="4411a212-50a0-4cbc-9f4a-eba04d9c4194"
         Name="Windows: INTERNET INFORMATION SERVICES signerad av O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -3159,7 +3159,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="a45efbb9-cc27-404b-b2f4-8fe8526db3fe"
+        Id="a45efbb9-cc27-404b-b2f4-8fe8526da2fe"
         Name="Windows: MICROSOFT (R) WINDOWS (R) OPERATING SYSTEM signerad av O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -3325,7 +3325,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="24b0037d-613c-4f3b-9528-bb340fb8b432"
+        Id="24b0037d-613c-4f3b-9528-ba240fb8b432"
         Name="Windows: INTEL® VROC OOB AGENT signerad av O=INTEL CORPORATION, S=CALIFORNIA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -3372,7 +3372,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="ee26aadb-9142-4bc7-961f-6dab3c1b42a9"
+        Id="ee26aadb-9142-4bc7-961f-6daa2c1b42a9"
         Name="Windows: FBUNINSTALLFILTERWARNING signerad av O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -3407,7 +3407,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="54ae7bdd-efc1-4ac6-bc3a-b399fe8f9752"
+        Id="54ae7bdd-efc1-4ac6-bc3a-a299fe8f9752"
         Name="Windows: SONITUDE SECCNH signerad av O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -3554,7 +3554,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="93c430d5-f58d-47d7-8d24-87dfb3fbf599"
+        Id="93c430d5-f58d-47d7-8d24-87dfa2fbf599"
         Name="Windows: INTEL(R) PLATFORM LICENSE MANAGER SERVICE signerad av O=INTEL CORPORATION, S=CALIFORNIA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -3576,7 +3576,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="79326bdc-f915-4d24-a8fd-6d55f3e2b312"
+        Id="79326bdc-f915-4d24-a8fd-6d55f3e2a212"
         Name="Windows: INTEL(R) RAPID STORAGE TECHNOLOGY MANAGEMENT SERVICE signerad av O=INTEL CORPORATION, S=CALIFORNIA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -3720,7 +3720,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="5c6b60cc-6f03-4aad-b350-b69e11a16c6a"
+        Id="5c6b60cc-6f03-4aad-a250-b69e11a16c6a"
         Name="Windows: INSIGHTSPROCESSINFO signerad av O=HP INC., L=PALO ALTO, S=CALIFORNIA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -3787,7 +3787,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="c86c2122-c883-46ed-b3c6-7bc5596e70b3"
+        Id="c86c2122-c883-46ed-a2c6-7bc5596e70a2"
         Name="Windows: FMAUDIOMONITOR.EXE signerad av O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
@@ -3989,7 +3989,7 @@
         </Conditions>
     </FilePublisherRule>
     <FilePublisherRule
-        Id="1dbe49df-6e60-4417-ad7d-6bb1cc7b3b6f"
+        Id="1dbe49df-6e60-4417-ad7d-6bb1cc7a2b6f"
         Name="Windows: ACROTRAY - ADOBE ACROBAT DISTILLER HELPER APPLICATION. signerad av O=ADOBE INC., L=SAN JOSE, S=CA, C=US"
         Description="" UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>

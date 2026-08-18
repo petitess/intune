@@ -23,7 +23,7 @@
             </FilePublisherCondition>
         </Conditions>
     </FilePublisherRule>
-    <FilePublisherRule Id="1e357e6b-d062-4424-86dc-ed9b3cdacb82"
+    <FilePublisherRule Id="1e357e6b-d062-4424-86dc-ed9a2cdacb82"
         Name="Vitlistning SuperOffice"
         Description="Tillåter medlemmar i gruppen Alla att installera och köra SuperOffice."
         UserOrGroupSid="S-1-1-0" Action="Allow">
@@ -75,7 +75,7 @@
         Description="Tillåter medlemmar i gruppen Alla att installera och köra PDF Merger and Splitter."
         UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
-            <FilePublisherCondition PublisherName="CN=2D886990-E0EF-49F0-890F-D3E0BBCAB331"
+            <FilePublisherCondition PublisherName="CN=2D886990-E0EF-49F0-890F-D3E0BBCAa231"
                 ProductName="ANYWAYSOFTINC.PDFMERGERSPLITTER" BinaryName="*">
                 <BinaryVersionRange LowSection="*" HighSection="*" />
             </FilePublisherCondition>
@@ -180,12 +180,12 @@
             </FilePublisherCondition>
         </Conditions>
     </FilePublisherRule>
-    <FilePublisherRule Id="925ef808-640f-4a30-b909-fa6ba3b36511"
+    <FilePublisherRule Id="925ef808-640f-4a30-b909-fa6ba3a26511"
         Name="Vitlistning SPOTIFYAB.SPOTIFYMUSIC"
         Description="Tillåter medlemmar i gruppen Alla att installera och köra SPOTIFYAB.SPOTIFYMUSIC."
         UserOrGroupSid="S-1-1-0" Action="Allow">
         <Conditions>
-            <FilePublisherCondition PublisherName="CN=453637B3-4E12-4CDF-B0D3-2A3C863BF6EF"
+            <FilePublisherCondition PublisherName="CN=453637a2-4E12-4CDF-B0D3-2A3C863BF6EF"
                 ProductName="SPOTIFYAB.SPOTIFYMUSIC" BinaryName="*">
                 <BinaryVersionRange LowSection="*" HighSection="*" />
             </FilePublisherCondition>

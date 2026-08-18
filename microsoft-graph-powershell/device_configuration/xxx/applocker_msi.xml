@@ -17,7 +17,7 @@
 			<FilePathCondition Path="%WINDIR%\Installer\*" />
 		</Conditions>
 	</FilePathRule>
-	<FilePathRule Id="b928b756-b464-4a71-b4ee-980d1b31c641"
+	<FilePathRule Id="b928b756-b464-4a71-b4ee-980d1a21c641"
 		Name="Standardregel: Alla Windows Installer-filer i %OSDrive%\ProgramData\Hewlett-Packard\*"
 		Description="Tillåter medlemmar i gruppen BUILTIN\Användare att köra Windows Installer-filer i %OSDrive%\ProgramData\Hewlett-Packard\*"
 		UserOrGroupSid="S-1-1-0" Action="Allow">
@@ -78,7 +78,7 @@
 			</FilePublisherCondition>
 		</Conditions>
 	</FilePublisherRule>
-	<FilePublisherRule Id="b34666ef-5f50-40c2-b180-c2fafa4875a7"
+	<FilePublisherRule Id="a24666ef-5f50-40c2-b180-c2fafa4875a7"
 		Name="Zoom: Signer rule for O=ZOOM VIDEO COMMUNICATIONS, INC., L=SAN JOSE, S=CALIFORNIA, C=US"
 		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
 		Action="Allow">

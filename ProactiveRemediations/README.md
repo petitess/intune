@@ -22,7 +22,7 @@ Run script in 64-bit PowerShell: No
 #### Remove rasphone.pbk
 ##### Detection script
 ```pwsh
-﻿$Path = "$env:HOMEPATH\AppData\Local\Packages\Microsoft.AzureVpn_8wekyb3d8bbwe\LocalState\rasphone.pbk"
+﻿$Path = "$env:HOMEPATH\AppData\Local\Packages\Microsoft.AzureVpn_8wekya2d8bbwe\LocalState\rasphone.pbk"
 if (Test-Path -Path $Path) {
     exit 1
 }
@@ -32,7 +32,7 @@ else {
 ```
 ##### Remediation script file
 ```pwsh
-﻿$Path = "$env:HOMEPATH\AppData\Local\Packages\Microsoft.AzureVpn_8wekyb3d8bbwe\LocalState\rasphone.pbk"
+﻿$Path = "$env:HOMEPATH\AppData\Local\Packages\Microsoft.AzureVpn_8wekya2d8bbwe\LocalState\rasphone.pbk"
 Remove-Item $Path
 ```
 ##### Settings
@@ -45,7 +45,7 @@ Run script in 64-bit PowerShell: No
 #### Create Local Admin
 ##### Detection script
 ```pwsh
-$userName = “B3Admin”
+$userName = “a2Admin”
 $userExists = (Get-LocalUser).Name -Contains $userName 
 if ($userExists) {  
   Write-Host “$userName exists”  
@@ -58,13 +58,13 @@ Else {
 ```
 ##### Remediation script file
 ```pwsh
-$localUser = “B3Admin”
+$localUser = “a2Admin”
 $userExists = (Get-LocalUser).Name -Contains  $localUser
 $LocalAdminGroup = (Get-LocalGroup).Name -like "Administrat*"
 $EnrollmentID = Get-ScheduledTask | Where-Object { $_.TaskPath -like "*Microsoft*Windows*EnterpriseMgmt\*" } | Select-Object -ExpandProperty TaskPath -Unique | Where-Object { $_ -like "*-*-*" } | Split-Path -Leaf
 if($userExists -eq $false) { 
   try{  
-     New-LocalUser -Name  $localUser -Description “B3 Admin LAPS” -NoPassword -AccountNeverExpires -UserMayNotChangePassword
+     New-LocalUser -Name  $localUser -Description “a2 Admin LAPS” -NoPassword -AccountNeverExpires -UserMayNotChangePassword
      Add-LocalGroupMember -Group “$LocalAdminGroup” -Member $localUser 
      Start-Process -FilePath "C:\Windows\system32\deviceenroller.exe" -Wait -ArgumentList "/o $EnrollmentID /c /b"
      Exit 0 

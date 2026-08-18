@@ -11,7 +11,7 @@
   ],
   "hashAlgorithm": null,
   "certificateValidityPeriodValue": 1,
-  "subjectNameFormatString": "CN=SSG\\{{UserName}}",
+  "subjectNameFormatString": "CN=ABCD11\\{{UserName}}",
   "renewalThresholdPercentage": 20,
   "keySize": "size4096",
   "deviceManagementApplicabilityRuleDeviceMode": null,

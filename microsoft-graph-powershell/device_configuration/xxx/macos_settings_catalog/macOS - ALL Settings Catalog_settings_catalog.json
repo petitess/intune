@@ -390,7 +390,7 @@
                         "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingInstance",
                         "simpleSettingValue": {
                           "settingValueTemplateReference": null,
-                          "value": "https://ssg365.sharepoint.com",
+                          "value": "https://ABCD11365.sharepoint.com",
                           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
                         },
                         "settingInstanceTemplateReference": null
@@ -1443,7 +1443,7 @@
         "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingInstance",
         "simpleSettingValue": {
           "settingValueTemplateReference": null,
-          "value": "https://ssg365.sharepoint.com/",
+          "value": "https://ABCD11365.sharepoint.com/",
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "settingInstanceTemplateReference": null
@@ -1611,7 +1611,7 @@
         "simpleSettingCollectionValue": [
           {
             "settingValueTemplateReference": null,
-            "value": "https://ssg365.sharepoint.com/",
+            "value": "https://ABCD11365.sharepoint.com/",
             "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
           }
         ],

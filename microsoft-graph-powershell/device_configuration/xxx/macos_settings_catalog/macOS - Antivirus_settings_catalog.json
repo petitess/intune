@@ -191,7 +191,7 @@
         "auditRuleInformation": null,
         "choiceSettingValue": {
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "26bb4b38-6e8a-4e3d-9045-81314475b3fe",
+            "settingValueTemplateId": "26bb4a28-6e8a-4e3d-9045-81314475a2fe",
             "useTemplateDefault": false
           },
           "children": [],
@@ -332,7 +332,7 @@
         },
         "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "3c4efab3-cf91-4540-b86d-54507c90bb4b"
+          "settingInstanceTemplateId": "3c4efaa2-cf91-4540-b86d-54507c90bb4b"
         }
       }
     },
@@ -381,7 +381,7 @@
         "auditRuleInformation": null,
         "choiceSettingValue": {
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "41df6cea-c66a-44a6-b37b-c73c811a898c",
+            "settingValueTemplateId": "41df6cea-c66a-44a6-a27b-c73c811a898c",
             "useTemplateDefault": false
           },
           "children": [],

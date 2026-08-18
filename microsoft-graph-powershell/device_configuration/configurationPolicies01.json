@@ -51,7 +51,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_mssecurityguide_applyuacrestrictionstolocalaccountsonnetworklogon_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "443c4209-0973-41b3-bccb-bbbc3d5a81a3",
+            "settingValueTemplateId": "443c4209-0973-41a2-bccb-bbbc3d5a81a3",
             "useTemplateDefault": false
           }
         },
@@ -77,7 +77,7 @@
                 "children": [],
                 "value": "device_vendor_msft_policy_config_mssecurityguide_configuresmbv1clientdriver_pol_secguide_smb1clientdriver_4",
                 "settingValueTemplateReference": {
-                  "settingValueTemplateId": "7b3823db-9ce0-4c46-8282-da2de3396551",
+                  "settingValueTemplateId": "7a2823db-9ce0-4c46-8282-da2de3396551",
                   "useTemplateDefault": false
                 }
               },
@@ -87,7 +87,7 @@
           ],
           "value": "device_vendor_msft_policy_config_mssecurityguide_configuresmbv1clientdriver_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "56202f91-eee8-4c14-b3e9-c4b7e72c28d8",
+            "settingValueTemplateId": "56202f91-eee8-4c14-a2e9-c4b7e72c28d8",
             "useTemplateDefault": false
           }
         },
@@ -170,7 +170,7 @@
                 "children": [],
                 "value": "device_vendor_msft_policy_config_msslegacy_ipv6sourceroutingprotectionlevel_disableipsourceroutingipv6_2",
                 "settingValueTemplateReference": {
-                  "settingValueTemplateId": "f4e884b8-1fb3-4352-a72d-0866307b9dbe",
+                  "settingValueTemplateId": "f4e884b8-1fa2-4352-a72d-0866307b9dbe",
                   "useTemplateDefault": false
                 }
               },
@@ -292,7 +292,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_admx_networkconnections_nc_showsharedaccessui_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "658d04ad-6c76-440d-b30c-0c3304f421ec",
+            "settingValueTemplateId": "658d04ad-6c76-440d-a20c-0c3304f421ec",
             "useTemplateDefault": false
           }
         },
@@ -320,7 +320,7 @@
                   "children": [
                     {
                       "settingInstanceTemplateReference": {
-                        "settingInstanceTemplateId": "1b15b254-b280-4b38-b22e-fe3ca5af7c70"
+                        "settingInstanceTemplateId": "1b15b254-b280-4a28-b22e-fe3ca5af7c70"
                       },
                       "settingDefinitionId": "device_vendor_msft_policy_config_connectivity_hardeneduncpaths_pol_hardenedpaths_value",
                       "simpleSettingValue": {
@@ -503,7 +503,7 @@
           ],
           "value": "device_vendor_msft_policy_config_printers_configurerpcconnectionpolicy_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "911bc668-aca7-40f8-920e-f70b35e052b2",
+            "settingValueTemplateId": "911bc668-aca7-40f8-920e-f70a25e052b2",
             "useTemplateDefault": false
           }
         },
@@ -522,7 +522,7 @@
           "children": [
             {
               "settingInstanceTemplateReference": {
-                "settingInstanceTemplateId": "0c505b3a-b1f3-4963-948a-e45ec4e04ee7"
+                "settingInstanceTemplateId": "0c505a2a-b1f3-4963-948a-e45ec4e04ee7"
               },
               "settingDefinitionId": "device_vendor_msft_policy_config_printers_configurerpclistenerpolicy_rpclistenerprotocols_enum",
               "choiceSettingValue": {
@@ -581,7 +581,7 @@
                 "value": 0,
                 "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue",
                 "settingValueTemplateReference": {
-                  "settingValueTemplateId": "51da7e44-cf39-4880-b3b2-8b40a4e4bb5e",
+                  "settingValueTemplateId": "51da7e44-cf39-4880-a2b2-8b40a4e4bb5e",
                   "useTemplateDefault": false
                 }
               },
@@ -603,7 +603,7 @@
       "id": "19",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "66b2729a-5232-4bb3-9106-7cf17f29df14"
+          "settingInstanceTemplateId": "66b2729a-5232-4ba2-9106-7cf17f29df14"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_printers_restrictdriverinstallationtoadministrators",
         "choiceSettingValue": {
@@ -646,7 +646,7 @@
           ],
           "value": "device_vendor_msft_policy_config_printers_configurecopyfilespolicy_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "8052e4ca-bb3e-42f3-aeff-bedccd112567",
+            "settingValueTemplateId": "8052e4ca-ba2e-42f3-aeff-bedccd112567",
             "useTemplateDefault": false
           }
         },
@@ -665,7 +665,7 @@
           "children": [],
           "value": "user_vendor_msft_policy_config_admx_wpn_nolockscreentoastnotification_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "69133b32-d460-4f1e-a573-ca09aef142c9",
+            "settingValueTemplateId": "69133a22-d460-4f1e-a573-ca09aef142c9",
             "useTemplateDefault": false
           }
         },
@@ -790,7 +790,7 @@
           "children": [
             {
               "settingInstanceTemplateReference": {
-                "settingInstanceTemplateId": "3cb3af79-0fb0-4502-b7bc-bb6f8e64512c"
+                "settingInstanceTemplateId": "3ca2af79-0fb0-4502-b7bc-bb6f8e64512c"
               },
               "settingDefinitionId": "device_vendor_msft_policy_config_system_bootstartdriverinitialization_selectdriverloadpolicy",
               "choiceSettingValue": {
@@ -826,7 +826,7 @@
           "children": [
             {
               "settingInstanceTemplateReference": {
-                "settingInstanceTemplateId": "125b38b9-28db-4504-94db-93e8df2ce458"
+                "settingInstanceTemplateId": "125a28b9-28db-4504-94db-93e8df2ce458"
               },
               "settingDefinitionId": "device_vendor_msft_policy_config_admx_grouppolicy_cse_registry_cse_nobackground10",
               "choiceSettingValue": {
@@ -878,7 +878,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_connectivity_disabledownloadingofprintdriversoverhttp_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "dce564b3-dc1e-443c-8691-13f79ee8da6d",
+            "settingValueTemplateId": "dce564a2-dc1e-443c-8691-13f79ee8da6d",
             "useTemplateDefault": false
           }
         },
@@ -909,7 +909,7 @@
       "id": "29",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "fb1c0fdf-250a-4aa2-999e-066b3bee7f02"
+          "settingInstanceTemplateId": "fb1c0fdf-250a-4aa2-999e-066a2bee7f02"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_localsecurityauthority_allowcustomsspsaps",
         "choiceSettingValue": {
@@ -1037,7 +1037,7 @@
                 "children": [],
                 "value": "device_vendor_msft_policy_config_remoteprocedurecall_restrictunauthenticatedrpcclients_rpcrestrictremoteclientslist_1",
                 "settingValueTemplateReference": {
-                  "settingValueTemplateId": "a7211876-0e46-44df-8b35-9cccf902617e",
+                  "settingValueTemplateId": "a7211876-0e46-44df-8a25-9cccf902617e",
                   "useTemplateDefault": false
                 }
               },
@@ -1097,7 +1097,7 @@
       "id": "38",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "40d3aaba-a55b-4aaf-b45b-2632b337ac98"
+          "settingInstanceTemplateId": "40d3aaba-a55b-4aaf-b45b-2632a237ac98"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_autoplay_setdefaultautorunbehavior",
         "choiceSettingValue": {
@@ -1195,7 +1195,7 @@
           "children": [
             {
               "settingInstanceTemplateReference": {
-                "settingInstanceTemplateId": "4b58ddd6-5d02-42b0-ab35-8aa8f4477a99"
+                "settingInstanceTemplateId": "4b58ddd6-5d02-42b0-aa25-8aa8f4477a99"
               },
               "settingDefinitionId": "device_vendor_msft_bitlocker_removabledrivesrequireencryption_rdvcrossorg",
               "choiceSettingValue": {
@@ -1413,7 +1413,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_fileexplorer_turnoffheapterminationoncorruption_0",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "8b382fb6-1d53-4024-914d-7a6fe0607b4d",
+            "settingValueTemplateId": "8a282fb6-1d53-4024-914d-7a6fe0607b4d",
             "useTemplateDefault": false
           }
         },
@@ -1887,7 +1887,7 @@
           ],
           "value": "device_vendor_msft_policy_config_internetexplorer_internetzoneallowscriptlets_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "a415b0b5-9806-4fdf-8a8c-73e098b3265f",
+            "settingValueTemplateId": "a415b0b5-9806-4fdf-8a8c-73e098a2265f",
             "useTemplateDefault": false
           }
         },
@@ -1899,7 +1899,7 @@
       "id": "65",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "091809e5-92a8-4b25-8b3a-f03ad1d0a87c"
+          "settingInstanceTemplateId": "091809e5-92a8-4b25-8a2a-f03ad1d0a87c"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_internetzoneallowupdatestostatusbarviascript",
         "choiceSettingValue": {
@@ -1935,7 +1935,7 @@
       "id": "66",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "4421ce4b-8b3e-4ac3-ac6b-63f2a0b8c768"
+          "settingInstanceTemplateId": "4421ce4b-8a2e-4ac3-ac6b-63f2a0b8c768"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_internetzoneallowvbscripttorunininternetexplorer",
         "choiceSettingValue": {
@@ -2175,7 +2175,7 @@
           ],
           "value": "device_vendor_msft_policy_config_internetexplorer_internetzoneenabledraggingofcontentfromdifferentdomainswithinwindows_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "1ebd8964-7859-4f33-b3d1-98f9bb4b7d90",
+            "settingValueTemplateId": "1ebd8964-7859-4f33-a2d1-98f9bb4b7d90",
             "useTemplateDefault": false
           }
         },
@@ -2194,7 +2194,7 @@
           "children": [
             {
               "settingInstanceTemplateReference": {
-                "settingInstanceTemplateId": "dd2e5b34-c2f6-46c6-8c51-4b9aec69efb1"
+                "settingInstanceTemplateId": "dd2e5a24-c2f6-46c6-8c51-4b9aec69efb1"
               },
               "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_internetzoneincludelocalpathwhenuploadingfilestoserver_iz_partname160a",
               "choiceSettingValue": {
@@ -2237,7 +2237,7 @@
                 "children": [],
                 "value": "device_vendor_msft_policy_config_internetexplorer_internetzoneinitializeandscriptactivexcontrols_iz_partname1201_3",
                 "settingValueTemplateReference": {
-                  "settingValueTemplateId": "7370acd9-0b38-453f-b76f-2f5fffd93026",
+                  "settingValueTemplateId": "7370acd9-0a28-453f-b76f-2f5fffd93026",
                   "useTemplateDefault": false
                 }
               },
@@ -2345,7 +2345,7 @@
                 "children": [],
                 "value": "device_vendor_msft_policy_config_internetexplorer_internetzonelogonoptions_iz_partname1a00_65536",
                 "settingValueTemplateReference": {
-                  "settingValueTemplateId": "9ada1109-3bb2-4ff6-86ed-0421bb3be807",
+                  "settingValueTemplateId": "9ada1109-3bb2-4ff6-86ed-0421ba2be807",
                   "useTemplateDefault": false
                 }
               },
@@ -2355,7 +2355,7 @@
           ],
           "value": "device_vendor_msft_policy_config_internetexplorer_internetzonelogonoptions_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "b32fe460-1e34-4e85-bcfc-8d67c980d318",
+            "settingValueTemplateId": "a22fe460-1e34-4e85-bcfc-8d67c980d318",
             "useTemplateDefault": false
           }
         },
@@ -2537,7 +2537,7 @@
           ],
           "value": "device_vendor_msft_policy_config_internetexplorer_internetzoneenableprotectedmode_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "54f3d270-abf7-4319-b5f0-d20688dab3fd",
+            "settingValueTemplateId": "54f3d270-abf7-4319-b5f0-d20688daa2fd",
             "useTemplateDefault": false
           }
         },
@@ -2753,7 +2753,7 @@
           ],
           "value": "device_vendor_msft_policy_config_internetexplorer_intranetzoneinitializeandscriptactivexcontrols_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "15b3f944-8ea7-4a91-9e81-5a085eee639a",
+            "settingValueTemplateId": "15a2f944-8ea7-4a91-9e81-5a085eee639a",
             "useTemplateDefault": false
           }
         },
@@ -2837,7 +2837,7 @@
       "id": "92",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "b94eaaa4-8fa1-4b36-afbd-634e5181a370"
+          "settingInstanceTemplateId": "b94eaaa4-8fa1-4a26-afbd-634e5181a370"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_localmachinezonejavapermissions",
         "choiceSettingValue": {
@@ -2887,7 +2887,7 @@
                 "children": [],
                 "value": "device_vendor_msft_policy_config_internetexplorer_lockeddowninternetzoneallowsmartscreenie_iz_partname2301_0",
                 "settingValueTemplateReference": {
-                  "settingValueTemplateId": "55941ab7-39b7-4fd6-b332-3c47cfd14fe1",
+                  "settingValueTemplateId": "55941ab7-39b7-4fd6-a232-3c47cfd14fe1",
                   "useTemplateDefault": false
                 }
               },
@@ -2933,7 +2933,7 @@
           ],
           "value": "device_vendor_msft_policy_config_internetexplorer_lockeddownintranetjavapermissions_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "98678104-6cbe-45a1-b343-4a376c2fad76",
+            "settingValueTemplateId": "98678104-6cbe-45a1-a243-4a376c2fad76",
             "useTemplateDefault": false
           }
         },
@@ -2945,14 +2945,14 @@
       "id": "95",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "8b713db8-b4c7-4f74-bb31-fdbab2d2adc5"
+          "settingInstanceTemplateId": "8b713db8-b4c7-4f74-ba21-fdbab2d2adc5"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_lockeddownlocalmachinezonejavapermissions",
         "choiceSettingValue": {
           "children": [
             {
               "settingInstanceTemplateReference": {
-                "settingInstanceTemplateId": "c9996b31-8f52-413d-941b-4e8a5f181754"
+                "settingInstanceTemplateId": "c9996a21-8f52-413d-941b-4e8a5f181754"
               },
               "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_lockeddownlocalmachinezonejavapermissions_iz_partname1c00",
               "choiceSettingValue": {
@@ -3024,14 +3024,14 @@
           "children": [
             {
               "settingInstanceTemplateReference": {
-                "settingInstanceTemplateId": "890e2205-b3b9-4335-8568-fc982d09f418"
+                "settingInstanceTemplateId": "890e2205-a2b9-4335-8568-fc982d09f418"
               },
               "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_lockeddownrestrictedsiteszoneallowsmartscreenie_iz_partname2301",
               "choiceSettingValue": {
                 "children": [],
                 "value": "device_vendor_msft_policy_config_internetexplorer_lockeddownrestrictedsiteszoneallowsmartscreenie_iz_partname2301_0",
                 "settingValueTemplateReference": {
-                  "settingValueTemplateId": "213326b3-5261-4c19-882a-a3f67f77d3a8",
+                  "settingValueTemplateId": "213326a2-5261-4c19-882a-a3f67f77d3a8",
                   "useTemplateDefault": false
                 }
               },
@@ -3197,7 +3197,7 @@
       "id": "102",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "09d5e2b3-1a71-4b7f-90e0-e9d4b3267696"
+          "settingInstanceTemplateId": "09d5e2a2-1a71-4b7f-90e0-e9d4a2267696"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_restrictedsiteszoneallowcopypasteviascript",
         "choiceSettingValue": {
@@ -3413,7 +3413,7 @@
       "id": "108",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "aab332c1-d04f-4a31-a31c-25f76e39b1fa"
+          "settingInstanceTemplateId": "aaa232c1-d04f-4a31-a31c-25f76e39b1fa"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_restrictedsiteszoneallowonlyapproveddomainstousetdcactivexcontrol",
         "choiceSettingValue": {
@@ -3643,7 +3643,7 @@
                 "children": [],
                 "value": "device_vendor_msft_policy_config_internetexplorer_restrictedsiteszoneallowautomaticpromptingforfiledownloads_iz_partname2200_3",
                 "settingValueTemplateReference": {
-                  "settingValueTemplateId": "a1dace27-4bcc-4830-92b3-bf5dd8424dc6",
+                  "settingValueTemplateId": "a1dace27-4bcc-4830-92a2-bf5dd8424dc6",
                   "useTemplateDefault": false
                 }
               },
@@ -3845,7 +3845,7 @@
       "id": "120",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "93948498-b331-4a0f-b405-05abb8e3db34"
+          "settingInstanceTemplateId": "93948498-a231-4a0f-b405-05abb8e3da24"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_restrictedsiteszoneincludelocalpathwhenuploadingfilestoserver",
         "choiceSettingValue": {
@@ -3905,7 +3905,7 @@
           ],
           "value": "device_vendor_msft_policy_config_internetexplorer_restrictedsiteszoneinitializeandscriptactivexcontrols_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "73d7aafe-78fe-4711-9cc7-04b357aa05f3",
+            "settingValueTemplateId": "73d7aafe-78fe-4711-9cc7-04a257aa05f3",
             "useTemplateDefault": false
           }
         },
@@ -4080,7 +4080,7 @@
       "id": "127",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "8a8864a5-ff59-4733-b3e4-9326ecc3c4d1"
+          "settingInstanceTemplateId": "8a8864a5-ff59-4733-a2e4-9326ecc3c4d1"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_restrictedsiteszonerunnetframeworkreliantcomponentssignedwithauthenticode",
         "choiceSettingValue": {
@@ -4195,7 +4195,7 @@
           "children": [
             {
               "settingInstanceTemplateReference": {
-                "settingInstanceTemplateId": "d2c8ff40-d9d8-4c61-876e-0d33006ba3b3"
+                "settingInstanceTemplateId": "d2c8ff40-d9d8-4c61-876e-0d33006ba3a2"
               },
               "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_restrictedsiteszonescriptingofjavaapplets_iz_partname1402",
               "choiceSettingValue": {
@@ -4238,7 +4238,7 @@
                 "children": [],
                 "value": "device_vendor_msft_policy_config_internetexplorer_restrictedsiteszoneshowsecuritywarningforpotentiallyunsafefiles_iz_partname1806_3",
                 "settingValueTemplateReference": {
-                  "settingValueTemplateId": "6bb372ea-531e-40cb-b38d-9c6cc2ad2803",
+                  "settingValueTemplateId": "6ba272ea-531e-40cb-a28d-9c6cc2ad2803",
                   "useTemplateDefault": false
                 }
               },
@@ -4274,7 +4274,7 @@
                 "children": [],
                 "value": "device_vendor_msft_policy_config_internetexplorer_restrictedsiteszoneenablecrosssitescriptingfilter_iz_partname1409_0",
                 "settingValueTemplateReference": {
-                  "settingValueTemplateId": "7cad257a-221f-4da5-b3c4-b02d0f33f7e8",
+                  "settingValueTemplateId": "7cad257a-221f-4da5-a2c4-b02d0f33f7e8",
                   "useTemplateDefault": false
                 }
               },
@@ -4296,7 +4296,7 @@
       "id": "133",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "8b37038d-16b1-4f36-a2b2-e8a4dd7aadab"
+          "settingInstanceTemplateId": "8a27038d-16b1-4f36-a2b2-e8a4dd7aadab"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_restrictedsiteszoneturnonprotectedmode",
         "choiceSettingValue": {
@@ -4356,7 +4356,7 @@
           ],
           "value": "device_vendor_msft_policy_config_internetexplorer_restrictedsiteszoneallowsmartscreenie_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "d70c46a8-9db1-412d-9555-dca4f65b9b33",
+            "settingValueTemplateId": "d70c46a8-9db1-412d-9555-dca4f65b9a23",
             "useTemplateDefault": false
           }
         },
@@ -4382,7 +4382,7 @@
                 "children": [],
                 "value": "device_vendor_msft_policy_config_internetexplorer_restrictedsiteszoneusepopupblocker_iz_partname1809_0",
                 "settingValueTemplateReference": {
-                  "settingValueTemplateId": "71fb3287-3287-4ed4-8bb2-6cbb7f22cf09",
+                  "settingValueTemplateId": "71fa2287-3287-4ed4-8bb2-6cbb7f22cf09",
                   "useTemplateDefault": false
                 }
               },
@@ -4411,7 +4411,7 @@
           "children": [
             {
               "settingInstanceTemplateReference": {
-                "settingInstanceTemplateId": "5ca857ef-b380-4b19-b80c-9e65f28acb55"
+                "settingInstanceTemplateId": "5ca857ef-a280-4b19-b80c-9e65f28acb55"
               },
               "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_restrictedsiteszoneallowuserdatapersistence_iz_partname1606",
               "choiceSettingValue": {
@@ -4454,7 +4454,7 @@
                 "children": [],
                 "value": "device_vendor_msft_policy_config_internetexplorer_restrictedsiteszoneallowlessprivilegedsites_iz_partname2101_3",
                 "settingValueTemplateReference": {
-                  "settingValueTemplateId": "f119831c-e5f9-4400-9b32-ec6d50753278",
+                  "settingValueTemplateId": "f119831c-e5f9-4400-9a22-ec6d50753278",
                   "useTemplateDefault": false
                 }
               },
@@ -4476,7 +4476,7 @@
       "id": "138",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "2b34cfca-bc11-4e3d-b6cd-5b784c6bf243"
+          "settingInstanceTemplateId": "2a24cfca-bc11-4e3d-b6cd-5b784c6bf243"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_trustedsiteszonedonotrunantimalwareagainstactivexcontrols",
         "choiceSettingValue": {
@@ -4548,14 +4548,14 @@
       "id": "140",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "63cea4c5-8324-4bfe-94a0-b6872af4f8b3"
+          "settingInstanceTemplateId": "63cea4c5-8324-4bfe-94a0-b6872af4f8a2"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_trustedsiteszonejavapermissions",
         "choiceSettingValue": {
           "children": [
             {
               "settingInstanceTemplateReference": {
-                "settingInstanceTemplateId": "c78fe183-5412-4bba-b353-0387354f4812"
+                "settingInstanceTemplateId": "c78fe183-5412-4bba-a253-0387354f4812"
               },
               "settingDefinitionId": "device_vendor_msft_policy_config_internetexplorer_trustedsiteszonejavapermissions_iz_partname1c00",
               "choiceSettingValue": {
@@ -4610,7 +4610,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_internetexplorer_allowcertificateaddressmismatchwarning_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "e5174eff-04c1-4292-8b3e-cc20e2d9c6e5",
+            "settingValueTemplateId": "e5174eff-04c1-4292-8a2e-cc20e2d9c6e5",
             "useTemplateDefault": false
           }
         },
@@ -4762,7 +4762,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_internetexplorer_protectionfromzoneelevationinternetexplorerprocesses_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "98194b78-041a-44ad-9b6f-b38a61d4f113",
+            "settingValueTemplateId": "98194b78-041a-44ad-9b6f-a28a61d4f113",
             "useTemplateDefault": false
           }
         },
@@ -5093,7 +5093,7 @@
       "id": "166",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "fc87eb74-b6b8-4732-9ad8-d47b3a6492d1"
+          "settingInstanceTemplateId": "fc87eb74-b6b8-4732-9ad8-d47a2a6492d1"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_admx_microsoftdefenderantivirus_disableblockatfirstseen",
         "choiceSettingValue": {
@@ -5374,7 +5374,7 @@
       "id": "179",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "9d4cbd9f-7b3c-4a20-90df-e7230404bf2e"
+          "settingInstanceTemplateId": "9d4cbd9f-7a2c-4a20-90df-e7230404bf2e"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_remotemanagement_allowunencryptedtraffic_client",
         "choiceSettingValue": {
@@ -5469,7 +5469,7 @@
       "id": "184",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "32b3de29-b99f-4afb-a6cd-ee582df0cb7e"
+          "settingInstanceTemplateId": "32a2de29-b99f-4afb-a6cd-ee582df0cb7e"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_audit_accountlogon_auditcredentialvalidation",
         "choiceSettingValue": {
@@ -5488,7 +5488,7 @@
       "id": "185",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "9b369aa9-fec8-4b08-b189-16ec1b34e773"
+          "settingInstanceTemplateId": "9a269aa9-fec8-4b08-b189-16ec1a24e773"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_audit_accountlogonlogoff_auditaccountlockout",
         "choiceSettingValue": {
@@ -5545,7 +5545,7 @@
       "id": "188",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "543b3def-6f0a-4cf6-8241-95c34d6cf20d"
+          "settingInstanceTemplateId": "543a2def-6f0a-4cf6-8241-95c34d6cf20d"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_audit_policychange_auditauthenticationpolicychange",
         "choiceSettingValue": {
@@ -5628,7 +5628,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_audit_accountmanagement_auditsecuritygroupmanagement_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "587cf162-4bc1-4df3-a0b3-b04b34720427",
+            "settingValueTemplateId": "587cf162-4bc1-4df3-a0a2-b04a24720427",
             "useTemplateDefault": false
           }
         },
@@ -5659,7 +5659,7 @@
       "id": "194",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "cfbb5d70-fc92-4af3-b32c-b16671b038db"
+          "settingInstanceTemplateId": "cfbb5d70-fc92-4af3-a22c-b16671b038db"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_audit_accountlogonlogoff_auditspeciallogon",
         "choiceSettingValue": {
@@ -5704,7 +5704,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_audit_detailedtracking_auditpnpactivity_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "08bb32e6-d609-444c-a827-51ad88665bf1",
+            "settingValueTemplateId": "08ba22e6-d609-444c-a827-51ad88665bf1",
             "useTemplateDefault": false
           }
         },
@@ -5761,7 +5761,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_audit_objectaccess_auditotherobjectaccessevents_3",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "d5dad8e7-bc0b-4ef7-8916-21be64079b33",
+            "settingValueTemplateId": "d5dad8e7-bc0b-4ef7-8916-21be64079a23",
             "useTemplateDefault": false
           }
         },
@@ -5811,7 +5811,7 @@
       "id": "202",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "2ccb34ec-e7e8-49c6-be8e-976dbac9e04e"
+          "settingInstanceTemplateId": "2cca24ec-e7e8-49c6-be8e-976dbac9e04e"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_audit_policychange_auditotherpolicychangeevents",
         "choiceSettingValue": {
@@ -5894,7 +5894,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_audit_system_auditsystemintegrity_3",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "2ffcd787-b772-4b32-8482-c9ca0ccc56ad",
+            "settingValueTemplateId": "2ffcd787-b772-4a22-8482-c9ca0ccc56ad",
             "useTemplateDefault": false
           }
         },
@@ -6027,7 +6027,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_defender_allowcloudprotection_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "9cb78a55-aca2-4486-b263-eb3b150de7c5",
+            "settingValueTemplateId": "9cb78a55-aca2-4486-b263-ea2b150de7c5",
             "useTemplateDefault": false
           }
         },
@@ -6280,7 +6280,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_defender_cloudblocklevel_2",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "a150d2c7-4380-4021-b311-54a4334f67d5",
+            "settingValueTemplateId": "a150d2c7-4380-4021-a211-54a4334f67d5",
             "useTemplateDefault": false
           }
         },
@@ -6292,7 +6292,7 @@
       "id": "221",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "3271caaa-ee8d-4e80-bd0b-82561023b318"
+          "settingInstanceTemplateId": "3271caaa-ee8d-4e80-bd0b-82561023a218"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_defender_cloudextendedtimeout",
         "simpleSettingValue": {
@@ -6349,7 +6349,7 @@
       "id": "224",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "887ee7fa-4a91-4468-b3e1-1b717c2c2618"
+          "settingInstanceTemplateId": "887ee7fa-4a91-4468-a2e1-1b717c2c2618"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_defender_enablenetworkprotection",
         "choiceSettingValue": {
@@ -6463,7 +6463,7 @@
       "id": "230",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "9d11f90e-97b9-41b3-8cbc-8382e2aa3bda"
+          "settingInstanceTemplateId": "9d11f90e-97b9-41a2-8cbc-8382e2aa3bda"
         },
         "settingDefinitionId": "device_vendor_msft_defender_configuration_hideexclusionsfromlocalusers",
         "choiceSettingValue": {
@@ -6576,14 +6576,14 @@
       "id": "236",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "81251104-89f3-4011-b3f9-6c1197395485"
+          "settingInstanceTemplateId": "81251104-89f3-4011-a2f9-6c1197395485"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_deviceguard_enablevirtualizationbasedsecurity",
         "choiceSettingValue": {
           "children": [],
           "value": "device_vendor_msft_policy_config_deviceguard_enablevirtualizationbasedsecurity_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "ac12acc6-5a5f-4285-b32d-2e09a37f315e",
+            "settingValueTemplateId": "ac12acc6-5a5f-4285-a22d-2e09a37f315e",
             "useTemplateDefault": false
           }
         },
@@ -6614,7 +6614,7 @@
       "id": "238",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "1fa97457-2a1f-4e33-b3c2-9a4c8930510d"
+          "settingInstanceTemplateId": "1fa97457-2a1f-4e33-a2c2-9a4c8930510d"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_deviceguard_machineidentityisolation",
         "choiceSettingValue": {
@@ -6711,7 +6711,7 @@
           "children": [
             {
               "settingInstanceTemplateReference": {
-                "settingInstanceTemplateId": "d69a5292-98d0-4b39-baad-5933fd881e3e"
+                "settingInstanceTemplateId": "d69a5292-98d0-4a29-baad-5933fd881e3e"
               },
               "settingDefinitionId": "vendor_msft_firewall_mdmstore_domainprofile_enablelogdroppedpackets",
               "choiceSettingValue": {
@@ -7091,7 +7091,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_lanmanworkstation_enableinsecureguestlogons_0",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "23d34d64-8a7c-403d-b931-3392cdb3d540",
+            "settingValueTemplateId": "23d34d64-8a7c-403d-b931-3392cda2d540",
             "useTemplateDefault": false
           }
         },
@@ -7198,7 +7198,7 @@
       "id": "250",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "6c0bd6db-6402-40b3-bc12-bb948dfc43cf"
+          "settingInstanceTemplateId": "6c0bd6db-6402-40a2-bc12-bb948dfc43cf"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_localpoliciessecurityoptions_microsoftnetworkclient_sendunencryptedpasswordtothirdpartysmbservers",
         "choiceSettingValue": {
@@ -7274,14 +7274,14 @@
       "id": "254",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "bab6332a-aac0-452d-ab3a-c3781552dc4f"
+          "settingInstanceTemplateId": "bab6332a-aac0-452d-aa2a-c3781552dc4f"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_localpoliciessecurityoptions_networkaccess_restrictanonymousaccesstonamedpipesandshares",
         "choiceSettingValue": {
           "children": [],
           "value": "device_vendor_msft_policy_config_localpoliciessecurityoptions_networkaccess_restrictanonymousaccesstonamedpipesandshares_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "2f4b3c7c-4bb1-46c1-8af2-220f80ca865f",
+            "settingValueTemplateId": "2f4a2c7c-4bb1-46c1-8af2-220f80ca865f",
             "useTemplateDefault": false
           }
         },
@@ -7338,7 +7338,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_localpoliciessecurityoptions_networksecurity_lanmanagerauthenticationlevel_5",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "a8418b3b-fe60-406c-b627-9c9d6e55beb9",
+            "settingValueTemplateId": "a8418a2b-fe60-406c-b627-9c9d6e55beb9",
             "useTemplateDefault": false
           }
         },
@@ -7407,7 +7407,7 @@
       "id": "261",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "7fed1de6-6d25-4b3a-87d1-939b59860ed9"
+          "settingInstanceTemplateId": "7fed1de6-6d25-4a2a-87d1-939b59860ed9"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_localpoliciessecurityoptions_useraccountcontrol_behavioroftheelevationpromptforstandardusers",
         "choiceSettingValue": {
@@ -7426,7 +7426,7 @@
       "id": "262",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "bab74079-a148-4ab7-b71b-0f5998fbb3e7"
+          "settingInstanceTemplateId": "bab74079-a148-4ab7-b71b-0f5998fba2e7"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_localpoliciessecurityoptions_useraccountcontrol_detectapplicationinstallationsandpromptforelevation",
         "choiceSettingValue": {
@@ -7490,7 +7490,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_localpoliciessecurityoptions_useraccountcontrol_useadminapprovalmode_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "2ab704e2-70fe-4b34-b0af-e4853438423d",
+            "settingValueTemplateId": "2ab704e2-70fe-4a24-b0af-e4853438423d",
             "useTemplateDefault": false
           }
         },
@@ -7509,7 +7509,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_localpoliciessecurityoptions_useraccountcontrol_virtualizefileandregistrywritefailurestoperuserlocations_1",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "fadefee1-4de8-455d-85a7-e1afb3e2c32f",
+            "settingValueTemplateId": "fadefee1-4de8-455d-85a7-e1afa2e2c32f",
             "useTemplateDefault": false
           }
         },
@@ -7547,7 +7547,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_applicationmanagement_allowgamedvr_0",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "cf8fb349-bd29-453f-9bd5-6a3bdeb9ecd4",
+            "settingValueTemplateId": "cf8fa249-bd29-453f-9bd5-6a3bdeb9ecd4",
             "useTemplateDefault": false
           }
         },
@@ -7673,7 +7673,7 @@
       "id": "275",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "9b0ceffd-7f83-4db3-a414-3bac67929fcb"
+          "settingInstanceTemplateId": "9b0ceffd-7f83-4da2-a414-3bac67929fcb"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_webthreatdefense_notifymalicious",
         "choiceSettingValue": {
@@ -7749,7 +7749,7 @@
       "id": "279",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "cb363c90-f514-46aa-acaf-760a277b8f7b"
+          "settingInstanceTemplateId": "ca263c90-f514-46aa-acaf-760a277b8f7b"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_smartscreen_enablesmartscreeninshell",
         "choiceSettingValue": {
@@ -7832,7 +7832,7 @@
           "children": [],
           "value": "device_vendor_msft_policy_config_systemservices_configurexboxliveauthmanagerservicestartupmode_4",
           "settingValueTemplateReference": {
-            "settingValueTemplateId": "bd8d9630-6358-451a-ab5b-92b31bd849a7",
+            "settingValueTemplateId": "bd8d9630-6358-451a-ab5b-92a21bd849a7",
             "useTemplateDefault": false
           }
         },
@@ -7965,7 +7965,7 @@
       "id": "290",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "ca63b0ee-d22a-4213-b313-a20114759415"
+          "settingInstanceTemplateId": "ca63b0ee-d22a-4213-a213-a20114759415"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_userrights_createglobalobjects",
         "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingCollectionInstance",
@@ -8211,7 +8211,7 @@
       "id": "302",
       "settingInstance": {
         "settingInstanceTemplateReference": {
-          "settingInstanceTemplateId": "cb80eb31-1b2f-419f-8667-dc6d0505e7f6"
+          "settingInstanceTemplateId": "cb80ea21-1b2f-419f-8667-dc6d0505e7f6"
         },
         "settingDefinitionId": "device_vendor_msft_policy_config_userrights_restorefilesanddirectories",
         "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingCollectionInstance",

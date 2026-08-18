@@ -52,4 +52,4 @@ $AppConfigUpdate = @{
   )
 }
 
-Invoke-MgGraphRequest -Method PATCH -Uri "https://graph.microsoft.com/beta/deviceAppManagement/mobileAppConfigurations/5dca3078-ed5f-4818-b36c-a20db8220e37" -Body ($AppConfigUpdate | ConvertTo-Json) -ContentType "application/json"
+Invoke-MgGraphRequest -Method PATCH -Uri "https://graph.microsoft.com/beta/deviceAppManagement/mobileAppConfigurations/5dca3078-ed5f-4818-a26c-a20db8220e37" -Body ($AppConfigUpdate | ConvertTo-Json) -ContentType "application/json"
