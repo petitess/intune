@@ -1767,7 +1767,7 @@
         "@odata.type": "#microsoft.graph.deviceManagementConfigurationSimpleSettingInstance",
         "simpleSettingValue": {
           "settingValueTemplateReference": null,
-          "value": "bcee8bc2-b710-439d-b5bd-f5b83846ddee",
+          "value": "<tenant_id>",
           "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue"
         },
         "settingInstanceTemplateReference": null
