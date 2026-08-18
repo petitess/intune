@@ -16,7 +16,7 @@ If ($Mode -eq "Install")
 {
     # Installerar...
    
-    Start-Process limepro-desktop-10.12.219.exe -Wait -ArgumentList 'LIMELANGUAGE=sv LIMESERVER=SRV253048.ad.almi.se LIMEDATABASE=Lime /quiet'
+    Start-Process limepro-desktop-10.12.219.exe -Wait -ArgumentList 'LIMELANGUAGE=sv LIMESERVER=SRV253048.ad.abcd.se LIMEDATABASE=Lime /quiet'
       
 
 }

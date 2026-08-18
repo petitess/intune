@@ -15,7 +15,7 @@ Param(
 If ($Mode -eq "Install")
 {
     # Installerar...
-    Start-Process msiexec.exe -Wait -ArgumentList '/i ALMI_PROD_DCEAdmin1200.msi /qn'
+    Start-Process msiexec.exe -Wait -ArgumentList '/i abcd_PROD_DCEAdmin1200.msi /qn'
 
     Copy-Item "DceAdmin.exe.config" -Destination "C:\Program Files (x86)\Visma\DCE Administrator" -Force -Recurse -ErrorAction Ignore
 
@@ -29,6 +29,6 @@ If ($Mode -eq "Install")
 If ($Mode -eq "Uninstall")
 {
     # Avinstallerar...
-    Start-Process msiexec.exe -Wait -ArgumentList '/x ALMI_PROD_DCEAdmin1200.msi /qn'
+    Start-Process msiexec.exe -Wait -ArgumentList '/x abcd_PROD_DCEAdmin1200.msi /qn'
 
 }
