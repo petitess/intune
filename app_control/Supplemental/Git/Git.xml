@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SiPolicy xmlns="urn:schemas-microsoft-com:sipolicy" PolicyType="Supplemental Policy">
+  <VersionEx>10.0.0.0</VersionEx>
+  <PlatformID>{2E07F7E4-194C-4D20-B7C9-6F44A6C5A234}</PlatformID>
+  <Rules>
+    <Rule>
+      <Option>Enabled:Unsigned System Integrity Policy</Option>
+    </Rule>
+    <Rule>
+      <Option>Enabled:Advanced Boot Options Menu</Option>
+    </Rule>
+    <Rule>
+      <Option>Required:Enforce Store Applications</Option>
+    </Rule>
+    <Rule>
+      <Option>Enabled:UMCI</Option>
+    </Rule>
+  </Rules>
+  <!--EKUS-->
+  <EKUs />
+  <!--File Rules-->
+  <FileRules />
+  <!--Signers-->
+  <Signers>
+    <Signer ID="ID_SIGNER_S_1" Name="Microsoft ID Verified Code Signing PCA 2021">
+      <CertRoot Type="TBS" Value="EA1159614FEB51156FD9F68A61A9561B4EFFDA1879C335949601FA0ECD56EC50A5D08F86BDC330E590FEABB0EDE1CFBC" />
+      <CertPublisher Value="Johannes Schindelin" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_7" Name="Microsoft Code Signing PCA 2024">
+      <CertRoot Type="TBS" Value="B52C1E712CF71D080614DDF95F8258BE0738C0722BD8A55F0AF4361BACEE35B6D73DCACB1B9DE10B5FD28508A3A50EAE" />
+      <CertPublisher Value="Microsoft Corporation" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_4F" Name="Microsoft Windows Production PCA 2026 RSA2048-SHA256">
+      <CertRoot Type="TBS" Value="C51500334CF6B4AE7E47FFF840D846F6724F7B8CC3D11FACBDF0B30FC56C41CF" />
+      <CertPublisher Value="Microsoft Windows" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_E8" Name="Microsoft Code Signing PCA 2024">
+      <CertRoot Type="TBS" Value="B52C1E712CF71D080614DDF95F8258BE0738C0722BD8A55F0AF4361BACEE35B6D73DCACB1B9DE10B5FD28508A3A50EAE" />
+      <CertPublisher Value="Microsoft Corporation" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_EA" Name="Microsoft ID Verified Code Signing PCA 2021">
+      <CertRoot Type="TBS" Value="EA1159614FEB51156FD9F68A61A9561B4EFFDA1879C335949601FA0ECD56EC50A5D08F86BDC330E590FEABB0EDE1CFBC" />
+      <CertPublisher Value="GitHub, Inc." />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_19F" Name="Sectigo Public Code Signing CA R36">
+      <CertRoot Type="TBS" Value="0EEB0F83C55CCAAF275CEC9CAAED00280B6DD9BD8E37BD8A191A5CF77A0E2D1298EDB019E2A1E67E3F7BD4B1C7616DC0" />
+      <CertPublisher Value="Johannes Schindelin" />
+    </Signer>
+  </Signers>
+  <!--Driver Signing Scenarios-->
+  <SigningScenarios>
+    <SigningScenario Value="131" ID="ID_SIGNINGSCENARIO_DRIVERS_1" FriendlyName="Auto generated policy on 11-22-2026">
+      <ProductSigners>
+        <AllowedSigners>
+          <AllowedSigner SignerId="ID_SIGNER_S_E8" />
+        </AllowedSigners>
+      </ProductSigners>
+    </SigningScenario>
+    <SigningScenario Value="12" ID="ID_SIGNINGSCENARIO_WINDOWS" FriendlyName="Auto generated policy on 11-22-2026">
+      <ProductSigners>
+        <AllowedSigners>
+          <AllowedSigner SignerId="ID_SIGNER_S_1" />
+          <AllowedSigner SignerId="ID_SIGNER_S_7" />
+          <AllowedSigner SignerId="ID_SIGNER_S_4F" />
+          <AllowedSigner SignerId="ID_SIGNER_S_EA" />
+          <AllowedSigner SignerId="ID_SIGNER_S_19F" />
+        </AllowedSigners>
+      </ProductSigners>
+    </SigningScenario>
+  </SigningScenarios>
+  <UpdatePolicySigners />
+  <CiSigners>
+    <CiSigner SignerId="ID_SIGNER_S_1" />
+    <CiSigner SignerId="ID_SIGNER_S_7" />
+    <CiSigner SignerId="ID_SIGNER_S_4F" />
+    <CiSigner SignerId="ID_SIGNER_S_EA" />
+    <CiSigner SignerId="ID_SIGNER_S_19F" />
+  </CiSigners>
+  <HvciOptions>0</HvciOptions>
+  <Settings>
+    <Setting Provider="PolicyInfo" Key="Information" ValueName="Name">
+      <Value>
+        <String>Supplemental_Git2</String>
+      </Value>
+    </Setting>
+  </Settings>
+  <BasePolicyID>{0510F47B-39BB-43BB-85AA-348FB15CE9C6}</BasePolicyID>
+  <PolicyID>{9341803C-8802-48FF-841F-82EDC9D0F3E4}</PolicyID>
+</SiPolicy>

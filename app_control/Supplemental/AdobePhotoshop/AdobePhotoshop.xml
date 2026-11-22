@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SiPolicy xmlns="urn:schemas-microsoft-com:sipolicy">
+  <VersionEx>10.0.0.0</VersionEx>
+  <PlatformID>{2E07F7E4-194C-4D20-B7C9-6F44A6C5A234}</PlatformID>
+  <Rules>
+    <Rule>
+      <Option>Enabled:Unsigned System Integrity Policy</Option>
+    </Rule>
+    <Rule>
+      <Option>Enabled:Advanced Boot Options Menu</Option>
+    </Rule>
+    <Rule>
+      <Option>Required:Enforce Store Applications</Option>
+    </Rule>
+    <Rule>
+      <Option>Enabled:UMCI</Option>
+    </Rule>
+  </Rules>
+  <!--EKUS-->
+  <EKUs />
+  <!--File Rules-->
+  <FileRules />
+  <!--Signers-->
+  <Signers>
+    <Signer ID="ID_SIGNER_S_1" Name="DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1">
+      <CertRoot Type="TBS" Value="65B1D4076A89AE273F57E6EEEDECB3EAE129B4168F76FA7671914CDF461D542255C59D9B85B916AE0CA6FC0FCF7A8E64" />
+      <CertPublisher Value="Adobe Inc." />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_24" Name="Microsoft Windows Third Party Component CA 2013">
+      <CertRoot Type="TBS" Value="C55EE44C6DE86FA9AC3FC90F84EF0D4A6CAD5AAC6A112047C88B997E7547AED1" />
+      <CertPublisher Value="Microsoft Windows Software Compatibility Publisher" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_25" Name="Microsoft Code Signing PCA 2011">
+      <CertRoot Type="TBS" Value="F6F717A43AD9ABDDC8CEFDDE1C505462535E7D1307E630F9544A2D14FE8BF26E" />
+      <CertPublisher Value="Microsoft Corporation" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_2B" Name="DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1">
+      <CertRoot Type="TBS" Value="65B1D4076A89AE273F57E6EEEDECB3EAE129B4168F76FA7671914CDF461D542255C59D9B85B916AE0CA6FC0FCF7A8E64" />
+      <CertPublisher Value="Adobe Inc." />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_2D" Name="Microsoft Code Signing PCA 2011">
+      <CertRoot Type="TBS" Value="F6F717A43AD9ABDDC8CEFDDE1C505462535E7D1307E630F9544A2D14FE8BF26E" />
+      <CertPublisher Value="Microsoft Corporation" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_2E" Name="Microsoft Code Signing PCA 2024">
+      <CertRoot Type="TBS" Value="B52C1E712CF71D080614DDF95F8258BE0738C0722BD8A55F0AF4361BACEE35B6D73DCACB1B9DE10B5FD28508A3A50EAE" />
+      <CertPublisher Value="Microsoft Corporation" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_3A" Name="Windows Production PCA 2023">
+      <CertRoot Type="TBS" Value="34EEC0CD7321C9C20309BEF31164D92B88E892341DE67FE2684D9E7FDA09C9E46B05498FB38E29B421E845FEB8C7A4CD" />
+      <CertPublisher Value="Microsoft Windows Publisher" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_49" Name="Microsoft Code Signing PCA 2024">
+      <CertRoot Type="TBS" Value="B52C1E712CF71D080614DDF95F8258BE0738C0722BD8A55F0AF4361BACEE35B6D73DCACB1B9DE10B5FD28508A3A50EAE" />
+      <CertPublisher Value="Microsoft Corporation" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_55" Name="Windows Production PCA 2023">
+      <CertRoot Type="TBS" Value="34EEC0CD7321C9C20309BEF31164D92B88E892341DE67FE2684D9E7FDA09C9E46B05498FB38E29B421E845FEB8C7A4CD" />
+      <CertPublisher Value="Microsoft Windows Publisher" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_88" Name="Sectigo RSA Code Signing CA 2">
+      <CertRoot Type="TBS" Value="54DE7E1F5B9B2C1834C8E4FEDEF7BEC89E6E7117EF761A80D1BCCEC1D63888D0D4AD1B6C5C6A4EA556436DDD29AAF904" />
+      <CertPublisher Value="Intel Corporation" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_A1" Name="Sectigo Public Code Signing CA R36">
+      <CertRoot Type="TBS" Value="0EEB0F83C55CCAAF275CEC9CAAED00280B6DD9BD8E37BD8A191A5CF77A0E2D1298EDB019E2A1E67E3F7BD4B1C7616DC0" />
+      <CertPublisher Value="Intel Corporation" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_AB" Name="Microsoft Windows Third Party Component CA 2013">
+      <CertRoot Type="TBS" Value="C55EE44C6DE86FA9AC3FC90F84EF0D4A6CAD5AAC6A112047C88B997E7547AED1" />
+      <CertPublisher Value="Microsoft Windows Software Compatibility Publisher" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_EF" Name="Microsoft ID Verified Code Signing PCA 2021">
+      <CertRoot Type="TBS" Value="EA1159614FEB51156FD9F68A61A9561B4EFFDA1879C335949601FA0ECD56EC50A5D08F86BDC330E590FEABB0EDE1CFBC" />
+      <CertPublisher Value="OpenJS Foundation" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_113" Name="DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1">
+      <CertRoot Type="TBS" Value="65B1D4076A89AE273F57E6EEEDECB3EAE129B4168F76FA7671914CDF461D542255C59D9B85B916AE0CA6FC0FCF7A8E64" />
+      <CertPublisher Value="NVIDIA Corporation" />
+    </Signer>
+    <Signer ID="ID_SIGNER_S_1B0" Name="Intel External Issuing CA 7B">
+      <CertRoot Type="TBS" Value="5FA042C979FABA67DE861093B4ACA808AE4BE0FCEDF123CB8AFE126856C0B6AC3451393048211DB8993914C5FF410BD8" />
+      <CertPublisher Value="Intel(R) Software Development Products" />
+    </Signer>
+  </Signers>
+  <!--Driver Signing Scenarios-->
+  <SigningScenarios>
+    <SigningScenario Value="131" ID="ID_SIGNINGSCENARIO_DRIVERS_1" FriendlyName="Auto generated policy on 11-21-2026">
+      <ProductSigners>
+        <AllowedSigners>
+          <AllowedSigner SignerId="ID_SIGNER_S_2B" />
+          <AllowedSigner SignerId="ID_SIGNER_S_2D" />
+          <AllowedSigner SignerId="ID_SIGNER_S_2E" />
+          <AllowedSigner SignerId="ID_SIGNER_S_3A" />
+          <AllowedSigner SignerId="ID_SIGNER_S_AB" />
+        </AllowedSigners>
+      </ProductSigners>
+    </SigningScenario>
+    <SigningScenario Value="12" ID="ID_SIGNINGSCENARIO_WINDOWS" FriendlyName="Auto generated policy on 11-21-2026">
+      <ProductSigners>
+        <AllowedSigners>
+          <AllowedSigner SignerId="ID_SIGNER_S_1" />
+          <AllowedSigner SignerId="ID_SIGNER_S_24" />
+          <AllowedSigner SignerId="ID_SIGNER_S_25" />
+          <AllowedSigner SignerId="ID_SIGNER_S_49" />
+          <AllowedSigner SignerId="ID_SIGNER_S_55" />
+          <AllowedSigner SignerId="ID_SIGNER_S_88" />
+          <AllowedSigner SignerId="ID_SIGNER_S_A1" />
+          <AllowedSigner SignerId="ID_SIGNER_S_EF" />
+          <AllowedSigner SignerId="ID_SIGNER_S_113" />
+          <AllowedSigner SignerId="ID_SIGNER_S_1B0" />
+        </AllowedSigners>
+      </ProductSigners>
+    </SigningScenario>
+  </SigningScenarios>
+  <UpdatePolicySigners />
+  <CiSigners>
+    <CiSigner SignerId="ID_SIGNER_S_1" />
+    <CiSigner SignerId="ID_SIGNER_S_24" />
+    <CiSigner SignerId="ID_SIGNER_S_25" />
+    <CiSigner SignerId="ID_SIGNER_S_49" />
+    <CiSigner SignerId="ID_SIGNER_S_55" />
+    <CiSigner SignerId="ID_SIGNER_S_88" />
+    <CiSigner SignerId="ID_SIGNER_S_A1" />
+    <CiSigner SignerId="ID_SIGNER_S_EF" />
+    <CiSigner SignerId="ID_SIGNER_S_113" />
+    <CiSigner SignerId="ID_SIGNER_S_1B0" />
+  </CiSigners>
+  <HvciOptions>0</HvciOptions>
+  <PolicyTypeID>{A244370E-44C9-4C06-B551-F6016E563076}</PolicyTypeID>
+</SiPolicy>
