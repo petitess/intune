@@ -1,0 +1,62 @@
+trigger:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - Pipelines/app_locker.ps1
+      - Pipelines/app_locker.yml
+      - Applocker/applocker/*.xml
+    exclude:
+      - Applocker/applocker/PAAL-Audits/*
+      - Applocker/applocker/AppLockerRules-20250409-ManagedInstaller.xml
+
+
+
+pool:
+  # vmImage: ubuntu-latest
+  name: vmmgmtprod0x
+
+variables:
+  azureSubscription: mg-abcd-root-01
+  workingDirectory: ./
+
+parameters:
+  - name: environments
+    type: object
+    default:
+      - test
+      - prod
+
+schedules:
+- cron: '0 21 * * sun'
+  displayName: "automatiserad"
+  always: true
+  branches:
+    include:
+      - main
+
+stages:
+  - ${{ each env in parameters.environments }}:    
+    - stage: deploy_${{ env }}
+      displayName: App Locker ${{ env }}
+      jobs:        
+        - deployment: intune
+          displayName: Intune
+          ${{ if eq(variables['Build.CronSchedule.DisplayName'], 'automatiserad') }}:
+            environment: schedule
+          ${{ else }}:
+            environment: ${{ env }}
+          strategy:
+            runOnce:
+              deploy:
+                steps:
+                  - checkout: self
+                  - task: AzureCLI@2
+                    displayName: ${{ env }}
+                    inputs:
+                      azureSubscription: $(azureSubscription)
+                      scriptType: pscore
+                      scriptPath: $(workingDirectory)/Pipelines/app_locker.ps1
+                      scriptArguments: ${{ env }}
+                      workingDirectory: $(workingDirectory)

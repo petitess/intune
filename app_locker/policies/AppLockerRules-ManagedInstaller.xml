@@ -1,0 +1,14 @@
+<RuleCollection Type="ManagedInstaller" EnforcementMode="Enabled">
+    <FilePublisherRule Id="3cf97403-1b4a-4492-8e70-98436cf78983"
+        Name="MICROSOFT.MANAGEMENT.SERVICES.INTUNEWINDOWSAGENT.EXE version 1.37.200.8 exactly in MICROSOFT INTUNE from O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
+        Description="2" UserOrGroupSid="S-1-1-0" Action="Allow">
+        <Conditions>
+            <FilePublisherCondition
+                PublisherName="O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
+                ProductName="*"
+                BinaryName="MICROSOFT.MANAGEMENT.SERVICES.INTUNEWINDOWSAGENT.EXE">
+                <BinaryVersionRange LowSection="1.37.200.8" HighSection="*" />
+            </FilePublisherCondition>
+        </Conditions>
+    </FilePublisherRule>
+</RuleCollection>

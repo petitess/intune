@@ -1,0 +1,368 @@
+<RuleCollection Type="Msi" EnforcementMode="Enabled">
+	<FilePublisherRule Id="b7af7102-efde-4369-8a89-7a6a392d1473"
+		Name="Standardregel: Alla digitalt signerade Windows Installer-filer"
+		Description="Tillåter medlemmar i gruppen BUILTIN\Användare att köra digitalt signerade Windows Installer-filer."
+		UserOrGroupSid="S-1-1-0" Action="Allow">
+		<Conditions>
+			<FilePublisherCondition PublisherName="*" ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="0.0.0.0" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePathRule Id="5b290184-345a-4453-b184-45305f6d9a54"
+		Name="Standardregel: Alla Windows Installer-filer i %systemdrive%\Windows\Installer"
+		Description="Tillåter medlemmar i gruppen BUILTIN\Användare att köra Windows Installer-filer i %systemdrive%\Windows\Installer."
+		UserOrGroupSid="S-1-1-0" Action="Allow">
+		<Conditions>
+			<FilePathCondition Path="%WINDIR%\Installer\*" />
+		</Conditions>
+	</FilePathRule>
+	<FilePathRule Id="3a984f34-a9ba-4e8f-a608-360990f21aa2"
+		Name="All Windows Installer files under %windir%\IMECache"
+		Description="Allows everyone to run installer files in the INTUNE cache."
+		UserOrGroupSid="S-1-1-0" Action="Allow">
+		<Conditions>
+			<FilePathCondition Path="%WINDIR%\IMECache\*" />
+		</Conditions>
+	</FilePathRule>
+	<FilePathRule Id="b928b756-b464-4a71-b4ee-980d1b31c641"
+		Name="Standardregel: Alla Windows Installer-filer i %OSDrive%\ProgramData\Hewlett-Packard\*"
+		Description="Tillåter medlemmar i gruppen BUILTIN\Användare att köra Windows Installer-filer i %OSDrive%\ProgramData\Hewlett-Packard\*"
+		UserOrGroupSid="S-1-1-0" Action="Allow">
+		<Conditions>
+			<FilePathCondition Path="%OSDrive%\ProgramData\Hewlett-Packard\*" />
+		</Conditions>
+	</FilePathRule>
+	<FilePathRule Id="c1e28d2b-d32a-4ffd-b9ff-a6b746725443"
+		Name="Standardregel: Alla HP Installer-filer i %OSDrive%\SWSetup\*"
+		Description="Tillåter medlemmar i gruppen BUILTIN\Användare att köra HP Installer-filer i %OSDrive%\SWSetup\*"
+		UserOrGroupSid="S-1-1-0" Action="Allow">
+		<Conditions>
+			<FilePathCondition Path="C:\SWSetup\*" />
+		</Conditions>
+	</FilePathRule>
+	<FilePublisherRule Id="5781c346-6a70-4a0d-a117-cfdc07614c87"
+		Name="HP: Signer rule for O=HP INC., L=PALO ALTO, S=CALIFORNIA, C=US"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=HP INC., L=PALO ALTO, S=CALIFORNIA, C=US" ProductName="*"
+				BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePathRule Id="64ad46ff-0d71-4fa0-a30b-3f3d30c5433d"
+		Name="Standardregel: Alla Windows Installer-filer"
+		Description="Tillåter medlemmar i gruppen BUILTIN\Administratör att köra alla Windows Installer-filer."
+		UserOrGroupSid="S-1-5-32-544" Action="Allow">
+		<Conditions>
+			<FilePathCondition Path="*.*" />
+		</Conditions>
+	</FilePathRule>
+	<FilePublisherRule Id="128a3de0-4f93-44c9-9adf-2b22307e057e"
+		Name="WebEx: Signer rule for O=CISCO WEBEX LLC, L=SAN JOSE, S=CALIFORNIA, C=US"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=CISCO WEBEX LLC, L=SAN JOSE, S=CALIFORNIA, C=US" ProductName="*"
+				BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule Id="7bdb0b73-c7ec-4b7a-949f-198bdb6624e2"
+		Name="WebEx: Signer rule for O=CISCO SYSTEMS, INC., L=SAN JOSE, S=CALIFORNIA, C=US"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=CISCO SYSTEMS, INC., L=SAN JOSE, S=CALIFORNIA, C=US"
+				ProductName="*"
+				BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule Id="b34666ef-5f50-40c2-b180-c2fafa4875a7"
+		Name="Zoom: Signer rule for O=ZOOM VIDEO COMMUNICATIONS, INC., L=SAN JOSE, S=CALIFORNIA, C=US"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=ZOOM VIDEO COMMUNICATIONS, INC., L=SAN JOSE, S=CALIFORNIA, C=US"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePathRule Id="8d3d6b10-9b8e-4c2a-9d1f-123456789abc" Name="Allow Intune Win32 MSI Cache"
+		Description="Allows MSI installers from the Intune Management Extension cache"
+		UserOrGroupSid="S-1-1-0" Action="Allow">
+		<Conditions>
+			<FilePathCondition
+				Path="C:\Program Files (x86)\Microsoft Intune Management Extension\Content\*" />
+		</Conditions>
+	</FilePathRule>
+	<FilePublisherRule Id="1e68322a-af41-4ea9-8bff-2ac551a86289"
+		Name="Excel2Word: Signer rule for CN=Rehngruppen AB, O=Rehngruppen AB, L=Stockholm, C=SE"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="CN=Rehngruppen AB, O=Rehngruppen AB, L=Stockholm, C=SE"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule Id="6201560f-246f-4781-a729-58f290e51743"
+		Name="BankID: Signer rule for CN=Finansiell ID-Teknik BID AB, O=Finansiell ID-Teknik BID AB, L=Stockholm, C=SE"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="CN=Finansiell ID-Teknik BID AB, O=Finansiell ID-Teknik BID AB, L=Stockholm, C=SE"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule Id="b0fe1c66-f942-424a-81f3-928b8f0fbf2b"
+		Name="BankID: Signer rule for CN=Flexera Software LLC, O=Flexera Software LLC, L=Itasca, S=Illinois, C=US"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="CN=Flexera Software LLC, O=Flexera Software LLC, L=Itasca, S=Illinois, C=US"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule Id="58223ac7-0092-4a77-89ba-7b12a539b6f6"
+		Name="BankID: Signer rule for O=FINANSIELL ID-TEKNIK BID AB, L=STOCKHOLM, C=SE"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=FINANSIELL ID-TEKNIK BID AB, L=STOCKHOLM, C=SE"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePathRule
+		Id="32b34f1b-507b-460e-8fa6-ac450b9a49c4"
+		Name="Standardregel: Alla filer finns i mappen %OSDRIVE%\Users\*\AppData\Local\Temp\WinGet\*"
+		Description="Tillåter medlemmar i gruppen Alla att köra program som finns i mappen %OSDRIVE%\Users\*\AppData\Local\Temp\WinGet\*."
+		UserOrGroupSid="S-1-1-0" Action="Allow">
+		<Conditions>
+			<FilePathCondition
+				Path="%OSDRIVE%\Users\*\AppData\Local\Temp\Winget\*" />
+		</Conditions>
+	</FilePathRule>
+	<FilePublisherRule Id="3ed806e5-98e4-4242-bebf-ae91dc3d3a77"
+		Name="Microsoft: Signer rule for O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
+				ProductName="VISUAL STUDIO CODE" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule Id="177fbb49-d61e-41e1-b74d-e0c27f829527"
+		Name="Microsoft: Signer rule for O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
+				ProductName="POWERTOYS (PREVIEW)" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule Id="91f621f5-1c8d-46ed-ae83-783fed3591e5"
+		Name="ImBox Chat: Signer rule for CN=ImBox Sweden AB, O=ImBox Sweden AB, L=Göteborg, C=SE"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="CN=ImBox Sweden AB, O=ImBox Sweden AB, L=Göteborg, C=SE"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule
+		Id="8148461d-65e7-4131-939d-85ef8a4680bf"
+		Name="ImBox Chat: Signer rule for O=IMBOX SWEDEN AB, L=GOTHENBURG, C=SE"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=IMBOX SWEDEN AB, L=GOTHENBURG, C=SE"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule
+		Id="704ec625-7d00-48fa-a1fd-288c238f8844"
+		Name="Tungsten Printix Client: Signer rule for CN=Tungsten Automation Corporation, O=Tungsten Automation Corporation, L=Irvine, S=California, C=US"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="CN=Tungsten Automation Corporation, O=Tungsten Automation Corporation, L=Irvine, S=California, C=US"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule
+		Id="23f9d87e-6c82-4e89-8af7-d2a069543d9a"
+		Name="Global Secure Access: Signer rule for O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
+				ProductName="GLOBAL SECURE ACCESS CLIENT INSTALLER (X64)" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule
+		Id="76c8cf7c-3c03-428f-bd1d-6ca1e3356a40"
+		Name="TeamViewer: Signer rule for CN=TeamViewer Germany GmbH, O=TeamViewer Germany GmbH, L=Göppingen, S=Baden-Württemberg, C=DE"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="CN=TeamViewer Germany GmbH, O=TeamViewer Germany GmbH, L=Göppingen, S=Baden-Württemberg, C=DE"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule
+		Id="0352ef9f-5654-43b3-9a0c-15574c480ba9"
+		Name="SSMS Sql: Signer rule for O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=MICROSOFT CORPORATION, L=REDMOND, S=WASHINGTON, C=US"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule
+		Id="6875fb56-9823-472e-89f8-3db6f8ad4ab5"
+		Name="Intune Script Signing: Signer rule for CN=Adam Gell, O=Adam Gell, L=Elizabethtown, S=Pennsylvania, C=US"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="CN=Adam Gell, O=Adam Gell, L=Elizabethtown, S=Pennsylvania, C=US"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule
+		Id="3e5ae3ce-0c1f-4efb-839b-4a917b764277"
+		Name="Intune Script Signing: Signer rule for O=BARCO N.V., L=KORTRIJK, S=WEST-VLAANDEREN, C=BE"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=BARCO N.V., L=KORTRIJK, S=WEST-VLAANDEREN, C=BE"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule
+		Id="e67e61cf-745d-4bb7-b0e8-43710bb5aa17"
+		Name="Dymo Connect: Signer rule for O=NEWELL BRANDS INC, S=GEORGIA, C=US"
+		Description="Information acquired from TrustedSigners.ps1" UserOrGroupSid="S-1-1-0"
+		Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=NEWELL BRANDS INC, S=GEORGIA, C=US"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePathRule
+		Id="c1b1ab2c-cdb9-4b12-9e10-41a7608bce0d"
+		Name="Standardregel: Alla filer finns i mappen Downloaded Installations\{0318E826-EB24-408D-9B95-FD644251C0B3}"
+		Description="Tillåter medlemmar i gruppen Alla att köra program som finns i mappen Downloaded Installations\{0318E826-EB24-408D-9B95-FD644251C0B3}."
+		UserOrGroupSid="S-1-1-0" Action="Allow">
+		<Conditions>
+			<FilePathCondition
+				Path="%LOCALAPPDATA%\Downloaded Installations\{0318E826-EB24-408D-9B95-FD644251C0B3}\*" />
+		</Conditions>
+	</FilePathRule>
+	<FilePublisherRule
+		Id="2fbac8d4-c656-4b7a-a272-c017a9b42caf"
+		Name="Vitlistning Caesar Document ActiveX"
+		Description="Tillåter medlemmar i gruppen Alla att installera och köra Caesar Document ActiveX."
+		UserOrGroupSid="S-1-1-0" Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=SuperOffice Business Solutions AB, L=GÖTEBORG, C=SE"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule
+		Id="635372eb-57ed-46b7-85e3-3a3c7f1f69a3"
+		Name="Vitlistning CtrlPrint Transfer Manager"
+		Description="Tillåter medlemmar i gruppen Alla att installera och köra CtrlPrint Transfer Manager."
+		UserOrGroupSid="S-1-1-0" Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=CTRLPRINT AB, L=STOCKHOLM, C=SE"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FilePublisherRule
+		Id="b81bd837-be7c-4d19-bf46-613786a3533e"
+		Name="Vitlistning Bruno"
+		Description="Tillåter medlemmar i gruppen Alla att installera och köra Bruno."
+		UserOrGroupSid="S-1-1-0" Action="Allow">
+		<Conditions>
+			<FilePublisherCondition
+				PublisherName="O=BRUNO SOFTWARE INC, L=BASTROP, S=TEXAS, C=US"
+				ProductName="*" BinaryName="*">
+				<BinaryVersionRange LowSection="*" HighSection="*" />
+			</FilePublisherCondition>
+		</Conditions>
+	</FilePublisherRule>
+	<FileHashRule Id="c50f8f1b-aa81-4f04-be62-fbe3dc455483"
+		Name="PronestorOutlook2016Setup.msi - HASH RULE"
+		Description="PronestorOutlook2016Setup.msi"
+		UserOrGroupSid="S-1-1-0" Action="Allow">
+		<Conditions>
+			<FileHashCondition>
+				<FileHash Type="SHA256"
+					Data="509AADE342BF7E59694F19D6F73972DBB49130A4CA6C772C649CB4C13A79BFAB"
+					SourceFileName="PronestorOutlook2016Setup.msi" />
+			</FileHashCondition>
+		</Conditions>
+	</FileHashRule>
+</RuleCollection>
