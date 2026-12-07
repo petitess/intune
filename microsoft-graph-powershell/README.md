@@ -22,3 +22,10 @@ $secureToken = ConvertTo-SecureString $token -AsPlainText -Force
 Connect-MgGraph -AccessToken $secureToken
 Get-MgContext
 ```
+### Filter
+```powershell
+$baseUri = "/beta/deviceManagement/configurationPolicies?`$filter=templateReference/templateFamily ne 'endpointSecurityApplicationControl'" 
+$Policies = (Invoke-MgGraphRequest -Method GET -Uri $baseUri).value
+$Policies | Select-Object name, id
+(Invoke-MgGraphRequest -Method GET -Uri "/beta/deviceManagement/configurationPolicies/aa097174-2316-4883-9ee0-4d3e07e86a19?`$expand=settings" ) | ConvertTo-Json -Depth 100
+```
