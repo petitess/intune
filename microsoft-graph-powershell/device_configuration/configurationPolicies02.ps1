@@ -1,10 +1,19 @@
 Connect-Graph -Scopes DeviceManagementConfiguration.Read.All, DeviceManagementConfiguration.ReadWrite.All, DeviceManagementScripts.ReadWrite.All
 #https://github.com/microsoftgraph/microsoft-graph-docs-contrib/blob/main/api-reference/beta/api/intune-deviceconfigv2-devicemanagementconfigurationpolicy-update.md
-$baseUri = "https://graph.microsoft.com/beta/deviceManagement/configurationPolicies" 
-
+$baseUri = "https://graph.microsoft.com/beta/deviceManagement/configurationPolicies?`$filter=templateReference/templateFamily eq 'endpointSecurityAttackSurfaceReduction'" 
 # Get all configuration policies
 $Policies = (Invoke-MgGraphRequest -Method GET -Uri $baseUri).value
 $Policies | Select-Object name, id
+
+$MyPolicies = @()
+$Policies | ForEach-Object {
+    $PolicyId = $_.id
+    $baseUri = "https://graph.microsoft.com/beta/deviceManagement/configurationPolicies/$($PolicyId)?`$expand=settings" 
+    # Get a configuration policy
+    $Policy = (Invoke-MgGraphRequest -Method GET -Uri $baseUri)
+    $MyPolicies += $Policy
+}
+$MyPolicies | ConvertTo-Json -Depth 20
 
 #Get a policy
 $Policy = (Invoke-MgGraphRequest -Method GET -Uri "$baseUri/15c1c269-342d-4422-b1d5-4e90b446c1ac?`$expand=settings")  | Select-Object -Property name, description, settings, platforms, technologies, templateReference
